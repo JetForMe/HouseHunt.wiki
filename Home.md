@@ -23,4 +23,4 @@ There are two main alternatives for my next house: something new or newly renova
 * 200 A electric service
 * A good place for a cat litter box
 * A place to build a small enclosed patio for cats
-
+* Back alley access to garage.
