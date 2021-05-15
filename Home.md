@@ -1,0 +1,26 @@
+# Requirements and Desires in a New House
+
+There are two main alternatives for my next house: something new or newly renovated, or something livable with good renovation potential. I'd prefer the former. The [432 N Catalina St](https://www.redfin.com/CA/Burbank/432-N-Catalina-St-91505/home/5393966) house was ideal.
+
+## Primary Requirements
+
+* 2+ BR, 2+ BA
+* Sunny, southwest-facing roof for solar
+* Modern interior
+* 2-car garage
+* Complete 1 BR ADU (or room to build one)
+* A back yard, ideally with a tree
+* Quiet location, Burbank (preferred), Toluca Lake, etc.
+* Kitchen open to living room
+* If renovated, new electrical, plumbing, and insulation
+
+## Nice to Have
+
+* All-electric house (i.e. no natural gas)
+* Preferably _no_ pool (but a hot tub is okay)
+* Multi-story
+* No HOA
+* 200 A electric service
+* A good place for a cat litter box
+* A place to build a small enclosed patio for cats
+
