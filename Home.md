@@ -1,6 +1,6 @@
 # Requirements and Desires in a New House
 
-There are two main alternatives for my next house: something new or newly renovated, or something livable with good renovation potential. I'd prefer the former. The [432 N Catalina St](https://www.redfin.com/CA/Burbank/432-N-Catalina-St-91505/home/5393966) [[house|Catalina]] was ideal.
+There are two main alternatives for my next house: something new or newly renovated, or something livable with good renovation potential. I'd prefer the former. The [[Catalina house|Catalina]] was ideal (Redfin [listing](https://www.redfin.com/CA/Burbank/432-N-Catalina-St-91505/home/5393966)).
 
 ## Primary Requirements
 
