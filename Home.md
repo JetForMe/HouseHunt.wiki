@@ -12,6 +12,7 @@ There are two main alternatives for my next house: something new or newly renova
 * A back yard, ideally with a tree
 * Quiet location, Burbank (preferred), Toluca Lake, etc.
 * Kitchen open to living room
+* Living room adequate for large sectional couch, large TV on wall, and large VR area (okay if I have to move coffee table or chairs, not the couch).
 * If renovated, new electrical, plumbing, and insulation
 
 ## Nice to Have
