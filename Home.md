@@ -2,6 +2,8 @@
 
 There are two main alternatives for my next house: something new or newly renovated, or something livable with good renovation potential. I'd prefer the former. The [[Catalina house|Catalina]] was ideal (Redfin [listing](https://www.redfin.com/CA/Burbank/432-N-Catalina-St-91505/home/5393966)).
 
+An alternative approach is to buy something in the right place with the right features (rear alley access, appropriate shading for PV), and [[remodel|remodel]].
+
 ## Primary Requirements
 
 * 2+ BR, 2+ BA
