@@ -24,6 +24,6 @@ An alternative approach is to buy something in the right place with the right fe
 * Multi-story
 * No HOA
 * 200 A electric service
-* A good place for a cat litter box
+* A good place for a cat litter box and food
 * A place to build a small enclosed patio for cats
-* Back alley access to garage.
+* Back alley access to garage
