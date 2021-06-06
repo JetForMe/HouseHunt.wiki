@@ -4,6 +4,8 @@ There are two main alternatives for my next house: something new or newly renova
 
 An alternative approach is to buy something in the right place with the right features (rear alley access, appropriate shading for PV), and [[renovate|Renovation]].
 
+Key desired improvements: updating the house’s exterior insulation to state-of-the art (for both heat and noise), as well as running Ethernet throughout.
+
 ## Primary Requirements
 
 * 2+ BR, 2+ BA
